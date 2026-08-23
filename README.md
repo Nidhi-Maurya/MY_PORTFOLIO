@@ -1,4 +1,4 @@
-<h1 align="center">Nidhi Maurya - Developer Portfolio</h1>
+<h1 align="center">Nidhi Maurya Portfolio</h1>
 
 <p align="center">
   <strong>A modern, responsive, and customizable portfolio for Nidhi Maurya (Software Developer)</strong>
@@ -405,7 +405,6 @@ TELEGRAM_CHAT_ID=123456789
 ```
 
 ---
-
 
 ## Packages Used :package:
 
