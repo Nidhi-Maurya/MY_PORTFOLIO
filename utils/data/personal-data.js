@@ -8,12 +8,12 @@ export const personalData = {
   phone: "+91 9026941626",
   address: "Gurugram,Haryana, India- 122001 ",
   github: "https://github.com/Nidhi-Maurya",
-  facebook: "https://www.facebook.com/abusaid.riyaz/",
-  linkedIn: "www.linkedin.com/in/nidhi-maurya-378a98251",
+  facebook: "",
+  linkedIn: "https://www.linkedin.com/in/nidhi-maurya-378a98251",
   twitter: "https://twitter.com/NidhiMaurya16",
   stackOverflow: "https://stackoverflow.com/users/33053943/nidhii-maurya",
   leetcode: "https://leetcode.com/u/Nidhiii1610/",
-  devUsername: "Nidhi-Maurya",
+
 
   resume:
     "https://drive.google.com/file/d/1yK0vJGw6SMEgnYItrojgtXSm7TVWnmzM/view?usp=sharing",

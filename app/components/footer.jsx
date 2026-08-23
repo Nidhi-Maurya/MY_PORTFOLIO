@@ -15,7 +15,7 @@ function Footer() {
             © Developer Portfolio by{" "}
             <Link
               target="_blank"
-              href="www.linkedin.com/in/nidhi-maurya-378a98251"
+              href="https://www.linkedin.com/in/nidhi-maurya-378a98251"
               className="text-[#16f2b3]"
             >
               Nidhi Maurya
@@ -32,7 +32,7 @@ function Footer() {
             </Link>
             <Link
               target="_blank"
-              href="https://github.com/said7388/developer-portfolio/fork"
+              href="https://github.com/Nidhi-Maurya"
               className="flex items-center gap-2 uppercase hover:text-[#16f2b3]"
             >
               <CgGitFork />

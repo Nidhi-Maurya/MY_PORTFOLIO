@@ -17,8 +17,8 @@ export const projectsData = [
       "TailwindCSS",
     ],
     role: "Full Stack Developer",
-    code: "",
-    demo: "",
+    code: "https://github.com/Nidhi-Maurya/Instagram_clone",
+    demo: "https://instagram-clone-1-xrtn.onrender.com/",
   },
   {
     id: 2,
@@ -33,8 +33,8 @@ export const projectsData = [
       "Youtube API",
     ],
     role: "Frontend Developer",
-    code: "",
-    demo: "",
+    code: "https://github.com/Nidhi-Maurya/YouTube_Clone",
+    demo: "https://youtube-clone-nidhi123.onrender.com",
   },
   {
     id: 3,
@@ -55,16 +55,17 @@ export const projectsData = [
     role: "Frontend Developer",
     demo: "",
   },
-  // {
-  //   id: 4,
-  //   name: "Newsroom Management",
-  //   description:
-  //     "My team and I developed a newspaper management dashboard application called Newsroom Management. As a front-end developer, I worked on creating the dashboard using NextJS, Material UI, Redux, Calendar, and other necessary npm libraries. We used React Redux to manage the application's state and React-hook-form and Sun Editor to handle forms.",
-  //   tools: ["NextJS", "Material UI", "Redux", "Sun Editor", "Calendar"],
-  //   code: "",
-  //   demo: "",
-  //   role: "Full Stack Developer",
-  // },
+
+  {
+    id: 4,
+    name: "API Tester",
+    description:
+      "I designed and developed a Postman-inspired API testing platform that enables developers to create, configure, and test REST API requests through an intuitive interface. I implemented support for HTTP methods, query parameters, request headers, request bodies, and real-time response visualization, with a focus on reusable components, responsive UI, and a smooth developer experience. The application was built using React and TypeScript with Vite and Tailwind CSS, following a scalable component-based architecture and modern frontend development practices.",
+    tools: ["React", "TypeScript", "Tailwind CSS", "Vite", "REST API"],
+    code: "https://github.com/Nidhi-Maurya/API-TESTER",
+    demo: "https://nidhi-api-tester.vercel.app/",
+    role: "Front End Developer",
+  },
 ];
 
 // Do not remove any property.

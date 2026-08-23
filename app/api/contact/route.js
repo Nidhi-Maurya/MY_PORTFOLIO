@@ -73,33 +73,39 @@ export async function POST(request) {
     const { name, email, message: userMessage } = payload;
     const token = process.env.TELEGRAM_BOT_TOKEN;
     const chat_id = process.env.TELEGRAM_CHAT_ID;
+    const emailAddr = process.env.EMAIL_ADDRESS;
+    const gmailPasskey = process.env.GMAIL_PASSKEY;
 
-    // Validate environment variables
-    if (!token || !chat_id) {
+    if (!emailAddr && (!token || !chat_id)) {
       return NextResponse.json({
         success: false,
-        message: 'Telegram token or chat ID is missing.',
+        message: 'Contact service configuration missing. Please set EMAIL_ADDRESS & GMAIL_PASSKEY or TELEGRAM credentials.',
       }, { status: 400 });
     }
 
     const message = `New message from ${name}\n\nEmail: ${email}\n\nMessage:\n\n${userMessage}\n\n`;
 
-    // Send Telegram message
-    const telegramSuccess = await sendTelegramMessage(token, chat_id, message);
+    let telegramSuccess = false;
+    let emailSuccess = false;
 
-    // Send email
-    const emailSuccess = await sendEmail(payload, message);
+    if (token && chat_id) {
+      telegramSuccess = await sendTelegramMessage(token, chat_id, message);
+    }
 
-    if (telegramSuccess && emailSuccess) {
+    if (emailAddr && gmailPasskey) {
+      emailSuccess = await sendEmail(payload, message);
+    }
+
+    if (emailSuccess || telegramSuccess) {
       return NextResponse.json({
         success: true,
-        message: 'Message and email sent successfully!',
+        message: 'Message sent successfully!',
       }, { status: 200 });
     }
 
     return NextResponse.json({
       success: false,
-      message: 'Failed to send message or email.',
+      message: 'Failed to send message. Please check server email/telegram credentials.',
     }, { status: 500 });
   } catch (error) {
     console.error('API Error:', error.message);
