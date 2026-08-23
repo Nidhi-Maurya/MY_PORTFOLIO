@@ -2,7 +2,14 @@
 import { servicesData } from "@/utils/data/servicesData";
 import Link from "next/link";
 import { BsCheckCircleFill } from "react-icons/bs";
-import { FaCode, FaCogs, FaLayerGroup, FaRocket, FaServer, FaTools } from "react-icons/fa";
+import {
+  FaCode,
+  FaCogs,
+  FaLayerGroup,
+  FaRocket,
+  FaServer,
+  FaTools,
+} from "react-icons/fa";
 import GlowCard from "../../helper/glow-card";
 
 const iconMap = {
@@ -16,7 +23,10 @@ const iconMap = {
 
 function Services() {
   return (
-    <div id="services" className="relative z-50 border-t my-12 lg:my-24 border-[#25213b]">
+    <div
+      id="services"
+      className="relative z-50 border-t my-12 lg:my-24 border-[#25213b]"
+    >
       <div className="w-[100px] h-[100px] bg-violet-100 rounded-full absolute top-6 left-[42%] translate-x-1/2 filter blur-3xl opacity-20"></div>
 
       <div className="flex justify-center -translate-y-[1px]">
@@ -42,7 +52,9 @@ function Services() {
               <div>
                 <div className="flex items-center justify-between mb-4">
                   <div className="p-3 bg-[#181d3d] rounded-lg border border-[#2a2e5a]">
-                    {iconMap[service.id] || <FaCode className="text-pink-500" size={32} />}
+                    {iconMap[service.id] || (
+                      <FaCode className="text-pink-500" size={32} />
+                    )}
                   </div>
                   <span className="text-xs text-[#16f2b3] bg-[#16f2b3]/10 px-2.5 py-1 rounded-full border border-[#16f2b3]/20 font-medium">
                     Freelance
@@ -79,7 +91,7 @@ function Services() {
           role="button"
           href="#contact"
         >
-          <span>Hire Me For a Project</span>
+          <span>Hire Me </span>
           <BsCheckCircleFill size={18} />
         </Link>
       </div>

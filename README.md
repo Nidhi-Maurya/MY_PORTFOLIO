@@ -1,11 +1,7 @@
-<p align="center" width="100%">
-    <img height="100" src="https://github.com/said7388/developer-portfolio/assets/77630868/c0064908-cd5f-4751-a77c-eba90a62b55c">
-</p>
-
-<h1 align="center">Developer Portfolio</h1>
+<h1 align="center">Nidhi Maurya - Developer Portfolio</h1>
 
 <p align="center">
-  <strong>A modern, responsive, and customizable portfolio template for developers and freelancers</strong>
+  <strong>A modern, responsive, and customizable portfolio for Nidhi Maurya (Software Developer)</strong>
 </p>
 
 <p align="center">
@@ -39,8 +35,8 @@ A professional portfolio template built with **Next.js 16**, **React 19**, and *
 </p>
 
 <p align="center">
-  <a href="https://abusaid.netlify.app/" target="_blank">
-    <strong>🚀 View Live Demo</strong>
+  <a href="https://nidhi-maurya.vercel.app/" target="_blank">
+    <strong>🚀 View Live Demo: https://nidhi-maurya.vercel.app/</strong>
   </a>
 </p>
 
@@ -88,6 +84,7 @@ This portfolio leverages the latest Next.js 16 and React 19 capabilities:
 | 🛠️ **Skills**     | Technical skills with animated marquee display      |
 | 🚀 **Projects**   | Showcase your best work with descriptions and links |
 | 🎓 **Education**  | Academic background and certifications              |
+| 🛠️ **Services**   | Freelancing services offered with interactive cards |
 | 📧 **Contact**    | Get in touch form with email/Telegram integration   |
 
 ---
@@ -309,6 +306,7 @@ export const personalData = {
 | `projects-data.js` | Portfolio projects with descriptions and links |
 | `skills.js`        | Technical skills and competencies              |
 | `educations.js`    | Academic background and certifications         |
+| `servicesData.js`  | Freelancing services data and icons            |
 | `contactsData.js`  | Contact form configuration                     |
 
 #### 🎨 Adding Your Profile Image
@@ -325,7 +323,7 @@ profile: "/your-image-name.png"; // or .jpg, .webp
 
 ### 🚀 Deploy to Vercel (Recommended)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/said7388/developer-portfolio)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Nidhi-Maurya/MY-Portfolio)
 
 **Manual Deployment:**
 
@@ -346,7 +344,7 @@ profile: "/your-image-name.png"; // or .jpg, .webp
 
 ### 🌐 Deploy to Netlify
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/said7388/developer-portfolio)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/Nidhi-Maurya/MY-Portfolio)
 
 **Manual Deployment:**
 
@@ -561,13 +559,13 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## Support :coffee:
 
-- ⭐ [Star the repository](https://github.com/said7388/developer-portfolio/stargazers)
-- � [Report bugs](https://github.com/said7388/developer-portfolio/issues)
-- � [Suggest features](https://github.com/said7388/developer-portfolio/discussions)
+- ⭐ [Star the repository](https://github.com/Nidhi-Maurya/MY-Portfolio/stargazers)
+- 🐛 [Report bugs](https://github.com/Nidhi-Maurya/MY-Portfolio/issues)
+- 💡 [Suggest features](https://github.com/Nidhi-Maurya/MY-Portfolio/discussions)
 
 ---
 
-![GitHub stars](https://img.shields.io/github/stars/said7388/developer-portfolio?style=social)
-![GitHub forks](https://img.shields.io/github/forks/said7388/developer-portfolio?style=social)
-![GitHub issues](https://img.shields.io/github/issues/said7388/developer-portfolio)
-![GitHub license](https://img.shields.io/github/license/said7388/developer-portfolio)
+![GitHub stars](https://img.shields.io/github/stars/Nidhi-Maurya/MY-Portfolio?style=social)
+![GitHub forks](https://img.shields.io/github/forks/Nidhi-Maurya/MY-Portfolio?style=social)
+![GitHub issues](https://img.shields.io/github/issues/Nidhi-Maurya/MY-Portfolio)
+![GitHub license](https://img.shields.io/github/license/Nidhi-Maurya/MY-Portfolio)
